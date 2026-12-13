@@ -4,10 +4,10 @@ Android APK compatibility guide for the Zecnero mobile mining application.
 
 ## Download
 
-The APK is published as a GitHub Release asset:
+The APK is available for direct download:
 
-- **File name:** `ZecneroMiner.apk`
-- **Download:** [Latest Release](https://github.com/mndgdd/ZecneroMiner/releases/latest)
+- **Download APK:** [ZecneroMiner.apk](https://github.com/mndgdd/ZecneroMiner/releases/download/v1.0.0/ZecneroMiner.apk)
+- **Release page:** [Latest Release](https://github.com/mndgdd/ZecneroMiner/releases/latest)
 
 ## Compatibility Criteria
 
