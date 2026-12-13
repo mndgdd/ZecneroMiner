@@ -107,11 +107,9 @@ The compiled application contains ARM binaries. It cannot run on x86 or x86_64 A
 
 Android 7 and below are not supported because the APK requires API level 26 or higher. Installation will be blocked by the system.
 
-## Manufacturer and Brand List
+## Phone Brands
 
-The following brands are expected to be compatible when the technical criteria above are satisfied.
-
-### Chinese and China-market Brands
+The following phone brands are expected to be compatible when the technical criteria above are satisfied.
 
 - Xiaomi / Redmi / POCO, including Dimensity 810 and Snapdragon 6-series devices
 - OPPO / OnePlus / realme, including ColorOS devices
@@ -122,9 +120,6 @@ The following brands are expected to be compatible when the technical criteria a
 - Lenovo
 - ASUS ROG
 - Transsion Tecno / Infinix / itel, which commonly use arm64 processors in Africa, Southeast Asia, and other markets
-
-### International Brands
-
 - Samsung Galaxy A / M / S series
 - Google Pixel
 - Motorola
@@ -138,4 +133,3 @@ The following brands are expected to be compatible when the technical criteria a
 
 - The brand list is informational only. CPU architecture, Android version, available RAM, and vendor-specific installation restrictions remain the decisive factors.
 - Some manufacturers may restrict sideloaded APK installation or require additional permission settings.
-- The APK should be downloaded only from the official GitHub Release page.
