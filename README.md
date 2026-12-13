@@ -15,6 +15,8 @@ The APK is available for direct download:
 
 Before starting mining, create a Zecnero wallet and copy its receiving address.
 
+Web wallet: [https://wallet.zecnero.org/](https://wallet.zecnero.org/)
+
 The mining payout address is the long `nu1...` string shown on the **Receive** page.
 
 1. Open the **Zecnero Wallet** app.
