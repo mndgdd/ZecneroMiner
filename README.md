@@ -14,9 +14,7 @@ The APK is available for direct download:
 1. Install the APK and allow installation from unknown sources if Android asks for permission.
 2. Create or import a Zecnero wallet, then copy the receiving address.
 3. Open **Zecnero Miner**, paste the address into the **Wallet address** field, and tap **Save & apply**.
-4. Keep the miner page open and the phone screen on while mining. Connect the phone to a charger for long mining sessions.
-5. If the screen turns off or the app is moved to the background, Android may pause the miner or terminate the process. Set a longer screen timeout and disable battery optimization or background restrictions for Zecnero Miner if the hashrate stops.
-6. Confirm that the hashrate, CPU usage, uptime, and mining log are updating.
+4. Confirm that the hashrate, CPU usage, uptime, and mining log are updating.
 
 The detailed wallet setup steps are below.
 
@@ -69,6 +67,8 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 A newly started miner may initially show `Accepted 0 / rejected 0`; accepted shares can take some time to appear.
 
 If an `H/s` hashrate value is displayed and updating, the miner is running.
+
+Keep the miner page open and the phone screen on while mining. Connect the phone to a charger for long mining sessions. If the screen turns off or the app is moved to the background, Android may pause the miner or terminate the process. Set a longer screen timeout and disable battery optimization or background restrictions for Zecnero Miner if the hashrate stops.
 
 ![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
 
