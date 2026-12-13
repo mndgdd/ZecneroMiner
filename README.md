@@ -70,6 +70,8 @@ If an `H/s` hashrate value is displayed and updating, the miner is running.
 
 Keep the phone screen on while mining. Open **Settings > Lock screen > Auto lock** (or **Settings > Display > Screen timeout**), then select **Never**.
 
+After opening the APK, the miner can continue running when the app is minimized, so other apps can be used while mining.
+
 ![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
 
 ## Compatibility Criteria
