@@ -45,6 +45,18 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 ![Copy the ZMR wallet address](docs/images/copy-wallet-address.png)
 
+### 4. Paste the address and confirm mining is running
+
+1. Open the **Zecnero Miner** app.
+2. Paste the copied `nu1...` wallet address into the **Wallet address** field.
+3. Tap **Save & apply**.
+4. If the hashrate, CPU usage, thread count, uptime, and mining log begin updating, the miner is running.
+5. Use **Pause** to stop mining temporarily or **Restart** to restart the mining process.
+
+A newly started miner may initially show `Accepted 0 / rejected 0`; accepted shares can take some time to appear.
+
+![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
+
 ## Compatibility Criteria
 
 A device can install and run the APK only when all of the following technical requirements are met:
