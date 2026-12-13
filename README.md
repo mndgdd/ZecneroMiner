@@ -1,0 +1,80 @@
+# ZMR Zecnero Mobile Miner
+
+Android APK compatibility guide for the Zecnero mobile mining application.
+
+## Download
+
+The APK is published as a GitHub Release asset:
+
+- **File name:** `ZecneroMiner.apk`
+- **Download:** [Latest Release](https://github.com/mndgdd/ZecneroMiner/releases/latest)
+
+## Compatibility Criteria
+
+A device can install and run the APK only when all of the following technical requirements are met:
+
+- **64-bit ARM processor (`arm64-v8a`)**
+- **Android 8.0 or later (`minSdkVersion 26`)**
+- **Recommended RAM:** 6 GB or more
+
+The manufacturer or brand does not determine compatibility. If the device meets the CPU architecture, Android version, and memory recommendation, the application should run regardless of the phone brand.
+
+## Supported Devices
+
+The APK is intended for:
+
+- 64-bit ARM Android phones released after approximately 2018
+- Android 8.0 through Android 15
+- Devices with at least 6 GB of RAM recommended
+- Examples include the Redmi Note 11 5G and phones using Dimensity or Snapdragon processors
+
+## Unsupported Devices
+
+### 32-bit ARM phones
+
+Devices using the older `armeabi-v7a` architecture cannot install the APK. Installation may fail with:
+
+```text
+INSTALL_FAILED_NO_MATCHING_ABIS
+```
+
+### x86 / x86_64 emulators and some tablets
+
+The compiled application contains ARM binaries. It cannot run on x86 or x86_64 Android emulators, and some x86-based tablets are also unsupported.
+
+### Android 7 or earlier
+
+Android 7 and below are not supported because the APK requires API level 26 or higher. Installation will be blocked by the system.
+
+## Manufacturer and Brand List
+
+The following brands are expected to be compatible when the technical criteria above are satisfied.
+
+### Chinese and China-market Brands
+
+- Xiaomi / Redmi / POCO, including Dimensity 810 and Snapdragon 6-series devices
+- OPPO / OnePlus / realme, including ColorOS devices
+- vivo / iQOO, including OriginOS devices
+- Huawei / Honor: limited to HarmonyOS 4.x or earlier devices that still support APK installation
+- Meizu (Flyme)
+- ZTE / nubia / RedMagic
+- Lenovo
+- ASUS ROG
+- Transsion Tecno / Infinix / itel, which commonly use arm64 processors in Africa, Southeast Asia, and other markets
+
+### International Brands
+
+- Samsung Galaxy A / M / S series
+- Google Pixel
+- Motorola
+- Sony Xperia
+- Nokia / HMD
+- Nothing
+- Fairphone
+- TCL / Alcatel
+
+## Important Notes
+
+- The brand list is informational only. CPU architecture, Android version, available RAM, and vendor-specific installation restrictions remain the decisive factors.
+- Some manufacturers may restrict sideloaded APK installation or require additional permission settings.
+- The APK should be downloaded only from the official GitHub Release page.
