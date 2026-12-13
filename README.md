@@ -9,6 +9,21 @@ The APK is available for direct download:
 - **Download APK:** [ZecneroMiner.apk](https://github.com/mndgdd/ZecneroMiner/releases/download/v1.0.0/ZecneroMiner.apk)
 - **Release page:** [Latest Release](https://github.com/mndgdd/ZecneroMiner/releases/latest)
 
+## Wallet Setup
+
+### 1. Create a wallet address
+
+Before starting mining, create a Zecnero wallet and copy its receiving address.
+
+1. Open the **Zecnero Wallet** app.
+2. Confirm that the selected network is **Mainnet**.
+3. Tap **Create wallet** to generate a new wallet address.
+4. If you already have a wallet, tap **Import wallet** and restore it with your recovery phrase.
+5. Save the recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
+6. Open the receive page and copy the wallet address for the mining configuration.
+
+![Zecnero Wallet create wallet screen](docs/images/create-wallet.png)
+
 ## Compatibility Criteria
 
 A device can install and run the APK only when all of the following technical requirements are met:
