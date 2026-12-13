@@ -15,7 +15,13 @@ The APK is available for direct download:
 
 Before starting mining, create a Zecnero wallet and copy its receiving address.
 
-1. Open the **Zecnero Wallet** app.
+The web wallet entry is:
+
+- [https://wallet.zecnero.org/](https://wallet.zecnero.org/)
+
+This URL is the wallet website. It is **not** the mining payout address. The actual receiving address is the long `nu1...` string shown on the **Receive** page.
+
+1. Open the **Zecnero Wallet** mobile app or the web wallet at [https://wallet.zecnero.org/](https://wallet.zecnero.org/).
 2. Confirm that the selected network is **Mainnet**.
 3. Tap **Create wallet** to generate a new wallet address.
 4. If you already have a wallet, tap **Import wallet** and restore it with your recovery phrase.
