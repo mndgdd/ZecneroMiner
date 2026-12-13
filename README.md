@@ -68,6 +68,8 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 A newly started miner may initially show `Accepted 0 / rejected 0`; accepted shares can take some time to appear.
 
+If an `H/s` hashrate value is displayed and updating, the miner is running.
+
 ![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
 
 ## Compatibility Criteria
