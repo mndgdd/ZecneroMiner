@@ -1,4 +1,4 @@
-# ZMR Zecnero Mobile Miner
+# ZMR Zecnero Mobile Miner Android APK
 
 Android APK compatibility guide for the Zecnero mobile mining application.
 
