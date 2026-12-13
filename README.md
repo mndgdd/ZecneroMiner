@@ -68,7 +68,7 @@ A newly started miner may initially show `Accepted 0 / rejected 0`; accepted sha
 
 If an `H/s` hashrate value is displayed and updating, the miner is running.
 
-Keep the miner page open and the phone screen on while mining. Connect the phone to a charger for long mining sessions. If the screen turns off or the app is moved to the background, Android may pause the miner or terminate the process. Set a longer screen timeout and disable battery optimization or background restrictions for Zecnero Miner if the hashrate stops.
+Keep the phone screen on while mining.
 
 ![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
 
