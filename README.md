@@ -20,9 +20,22 @@ Before starting mining, create a Zecnero wallet and copy its receiving address.
 3. Tap **Create wallet** to generate a new wallet address.
 4. If you already have a wallet, tap **Import wallet** and restore it with your recovery phrase.
 5. Save the recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
-6. Open the receive page and copy the wallet address for the mining configuration.
+6. Wait for the wallet to finish initial setup.
 
 ![Zecnero Wallet create wallet screen](docs/images/create-wallet.png)
+
+### 2. Get the wallet address
+
+After the wallet is created, copy the receiving address that will be used for mining rewards.
+
+1. On the wallet home screen, tap **Receive**.
+2. Copy the displayed ZMR receiving address.
+3. Paste the address into the miner's wallet address or reward address setting.
+4. Verify the copied address before starting mining.
+
+Use **Receive** to obtain the deposit address. Do not use **Send** for the mining reward address.
+
+![Zecnero Wallet Receive button](docs/images/receive-address.png)
 
 ## Compatibility Criteria
 
