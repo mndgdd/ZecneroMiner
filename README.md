@@ -12,11 +12,6 @@ Zecnero (ZMR) is a fair-launch, CPU-mined privacy proof-of-work coin. Its mainne
 - **Early issuance:** Shortly after launch, only about 17,000 ZMR had been issued. At block `2,840`, total block subsidy was approximately `17,750 ZMR`, including the 3% founder stream; the miner share before pool fees was approximately `17,218 ZMR`.
 - **Mining estimate:** An early-network estimate is about **0.2 ZMR per day per 1 kH/s**, before pool fees and difficulty changes. Actual earnings vary with network hashrate, difficulty, pool fees, uptime, and hardware efficiency.
 
-Official resources:
-
-- Website: [https://zecnero.org/](https://zecnero.org/)
-- Miner source: [https://gitlab.com/zecnero/xmrig-zecnero](https://gitlab.com/zecnero/xmrig-zecnero)
-
 ## Download
 
 The APK is available for direct download:
