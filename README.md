@@ -16,7 +16,7 @@ Zecnero (ZMR) is a fair-launch, CPU-mined privacy proof-of-work coin. Its mainne
 
 The APK is available for direct download:
 
-- **Download APK:** [ZecneroMiner.apk](https://github.com/mndgdd/ZecneroMiner/releases/download/v1.0.4/ZecneroMiner.apk)
+- **Download APK:** [ZecneroMiner.apk](https://github.com/mndgdd/ZecneroMiner/releases/download/v1.0.5/ZecneroMiner.apk)
 - **Release page:** [Latest Release](https://github.com/mndgdd/ZecneroMiner/releases/latest)
 
 ## Supported Languages
