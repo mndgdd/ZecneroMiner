@@ -25,14 +25,6 @@ The miner interface includes:
 
 English, Español, Français, Deutsch, Português, Русский, 简体中文, 繁體中文, 日本語, 한국어, العربية, हिन्दी, Türkçe, Tiếng Việt, Bahasa Indonesia, Italiano, Nederlands, Polski, ไทย.
 
-## Usage
-
-1. Create or import a Zecnero wallet, then copy the receiving address.
-2. Open **Zecnero Miner**, paste the address into the **Wallet address** field, and tap **Save & apply**.
-3. Confirm that the hashrate, CPU usage, uptime, and mining log are updating.
-
-The detailed wallet setup steps are below.
-
 ## Wallet Setup
 
 ### 1. Create a wallet address
