@@ -27,10 +27,9 @@ English, Español, Français, Deutsch, Português, Русский, 简体中文,
 
 ## Usage
 
-1. Install the APK and allow installation from unknown sources if Android asks for permission.
-2. Create or import a Zecnero wallet, then copy the receiving address.
-3. Open **Zecnero Miner**, paste the address into the **Wallet address** field, and tap **Save & apply**.
-4. Confirm that the hashrate, CPU usage, uptime, and mining log are updating.
+1. Create or import a Zecnero wallet, then copy the receiving address.
+2. Open **Zecnero Miner**, paste the address into the **Wallet address** field, and tap **Save & apply**.
+3. Confirm that the hashrate, CPU usage, uptime, and mining log are updating.
 
 The detailed wallet setup steps are below.
 
