@@ -77,7 +77,7 @@ Keep the phone screen on while mining. Open **Settings > Lock screen > Auto lock
 
 After opening the APK, the miner can continue running when the app is minimized, so other apps can be used while mining.
 
-Opening other apps will slow the miner down and reduce the displayed H/s, because every running app shares the same CPU. The hashrate is most stable when the miner is the only app actively running. If the H/s drops while another app is open, close that app and return to the miner to restore the hashrate.
+Opening other apps will slow the miner down and reduce the displayed H/s, because every running app shares the same CPU. This is normal behavior. If the hashrate drops after opening another app, close that app and return to the miner to restore the hashrate. The hashrate is most stable when the miner is the only app actively running.
 
 ![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
 
@@ -149,4 +149,4 @@ The following phone brands are expected to be compatible when the technical crit
 - The brand list is informational only. CPU architecture, Android version, available RAM, and vendor-specific installation restrictions remain the decisive factors.
 - Some manufacturers may restrict sideloaded APK installation or require additional permission settings.
 - Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
-- Other apps share the CPU and can lower the H/s; keep the miner as the only active app for the most stable hashrate.
+- A lower H/s after opening other apps is normal because they share the CPU; close the other app and return to the miner to restore the hashrate.
