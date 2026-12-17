@@ -79,6 +79,10 @@ After opening the APK, the miner can continue running when the app is minimized,
 
 ![Zecnero Miner running with wallet address](docs/images/mining-running.jpg)
 
+### Payout
+
+Mining rewards are paid automatically once the accumulated balance reaches **0.5 ZMR**. No manual withdrawal is required; the reward is sent directly to the payout address configured above.
+
 ## Compatibility Criteria
 
 A device can install and run the APK only when all of the following technical requirements are met:
@@ -142,3 +146,4 @@ The following phone brands are expected to be compatible when the technical crit
 
 - The brand list is informational only. CPU architecture, Android version, available RAM, and vendor-specific installation restrictions remain the decisive factors.
 - Some manufacturers may restrict sideloaded APK installation or require additional permission settings.
+- Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
