@@ -39,7 +39,7 @@ The mining payout address is the long `nu1...` string shown on the **Receive** p
 2. Confirm that the selected network is **Mainnet**.
 3. Tap **Create wallet** to generate a new wallet address.
 4. If you already have a wallet, tap **Import wallet** and restore it with your recovery phrase.
-5. Save the recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
+5. Back up the 24-word recovery phrase offline. The safest way is to handwrite all 24 English words on paper or in a notebook and keep it somewhere safe. If you keep it as a text file, do not store it in plain text: create a `.txt` file, compress it into an encrypted ZIP with a strong password, and only then upload the encrypted archive to cloud drives. Use a long, unique password and keep it separate from the archive; for extra safety, store copies on different cloud drives or storage locations. Never share the phrase or upload an unencrypted file.
 6. Wait for the wallet to finish initial setup.
 
 ![Zecnero Wallet create wallet screen](docs/images/create-wallet.png)
@@ -149,4 +149,5 @@ The following phone brands are expected to be compatible when the technical crit
 - The brand list is informational only. CPU architecture, Android version, available RAM, and vendor-specific installation restrictions remain the decisive factors.
 - Some manufacturers may restrict sideloaded APK installation or require additional permission settings.
 - Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
+- Back up the 24-word recovery phrase offline, preferably by hand on paper or in a notebook. If stored as a file, encrypt it in a password-protected ZIP before uploading to cloud drives, use a strong unique password kept separately, and consider copies on different cloud drives. Never share the phrase or upload an unencrypted file.
 - A lower H/s after opening other apps is normal because they share the CPU; close the other app and return to the miner to restore the hashrate.
