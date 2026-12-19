@@ -23,7 +23,7 @@ The APK is available for direct download:
 
 The miner interface includes:
 
-English, Español, Français, Deutsch, Português, Русский, 简体中文, 繁體中文, 日本語, 한국어, العربية, हिन्दी, Türkçe, Tiếng Việt, Bahasa Indonesia, Italiano, Nederlands, Polski, ไทย.
+English, Spanish, French, German, Portuguese, Russian, Chinese (Simplified), Chinese (Traditional), Japanese, Korean, Arabic, Hindi, Turkish, Vietnamese, Indonesian, Italian, Dutch, Polish, Thai.
 
 ## Wallet Setup
 
