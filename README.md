@@ -83,7 +83,7 @@ Opening other apps will slow the miner down and reduce the displayed H/s, becaus
 
 ### Payout
 
-Mining rewards are paid automatically once the accumulated balance reaches **0.5 ZMR**. No manual withdrawal is required; the reward is sent directly to the mining address you filled in (your wallet address).
+Mining rewards are paid automatically once the accumulated balance reaches the selected pool threshold: **0.01 ZMR** on Suprnova (the default pool) or **0.5 ZMR** on the official pool. No manual withdrawal is required; the reward is sent directly to the mining address you filled in (your wallet address).
 
 ## Compatibility Criteria
 
@@ -148,6 +148,6 @@ The following phone brands are expected to be compatible when the technical crit
 
 - The brand list is informational only. CPU architecture, Android version, available RAM, and vendor-specific installation restrictions remain the decisive factors.
 - Some manufacturers may restrict sideloaded APK installation or require additional permission settings.
-- Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
+- Rewards are paid automatically once the accumulated balance reaches the selected pool threshold (**0.01 ZMR** on Suprnova, the default, or **0.5 ZMR** on the official pool); no manual withdrawal is needed.
 - Back up the 24-word recovery phrase offline, preferably by hand on paper or in a notebook. If stored as a file, write the 24 words into a `.txt`, encrypt it in a password-protected ZIP before uploading to cloud drives, use a long memorable password to avoid forgetting it, test opening the ZIP with the password multiple times, and keep the encrypted ZIP on different cloud drives or other storage locations to avoid forgetting the recovery phrase. Never share the phrase or upload an unencrypted file.
 - A lower H/s after opening other apps is normal because they share the CPU; close the other app and return to the miner to restore the hashrate.
