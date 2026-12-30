@@ -83,7 +83,7 @@ After opening the APK, the miner can continue running when the app is minimized,
 
 Opening other apps will slow the miner down and reduce the displayed H/s, because every running app shares the same CPU. This is normal behavior. If the hashrate drops after opening another app, close that app and return to the miner to restore the hashrate. The hashrate is most stable when the miner is the only app actively running.
 
-**Screen off and background running.** The miner keeps mining with the screen off while the app stays in the background. A foreground service and a wake lock keep the process and the temperature monitor alive, so you do not need to keep the screen on. Some manufacturers aggressively stop background apps; if mining is interrupted when the screen is off, keep the screen on or add Zecnero Miner to the battery-optimization and auto-start whitelist.
+**Screen off and background running.** The miner keeps mining with the screen off while the app stays in the background. A foreground service and a wake lock keep the process and the temperature monitor alive, so you do not need to keep the screen on. Some phones may force-stop background apps; if mining is interrupted when the screen is off, keep the screen on or add Zecnero Miner to the battery-optimization and auto-start whitelist.
 
 **Automatic thermal protection.** Mining pauses automatically when the CPU reaches 70°C or the battery reaches 46°C. It resumes automatically once the CPU cools to 60°C or below and the battery to 38°C or below. The pause and resume cycle runs on its own, without opening the app.
 
