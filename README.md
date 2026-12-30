@@ -73,7 +73,7 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 If an `H/s` hashrate value is displayed and updating, the miner is running.
 
-Keep the phone screen on while mining. Open **Settings > Lock screen > Auto lock** (or **Settings > Display > Screen timeout**), then select **Never**.
+Screen-off mining is supported: the app keeps running in the background with a foreground service and wake lock. If your phone manufacturer aggressively kills background apps, keep the screen on or add Zecnero Miner to the battery-optimization and auto-start whitelist. To keep the screen on, open **Settings > Lock screen > Auto lock** (or **Settings > Display > Screen timeout**) and select **Never**.
 
 After opening the APK, the miner can continue running when the app is minimized, so other apps can be used while mining.
 
